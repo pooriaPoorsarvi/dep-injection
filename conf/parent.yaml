@@ -1,0 +1,34 @@
+components:
+  c:
+    _target_: components.C
+    _scope_: singleton
+    name: "shared-c-instance"
+
+  b:
+    _target_: components.B
+    threshold: 10
+    label: "default-label"
+
+  d:
+    _target_: components.D
+    tag: "default-tag"
+
+  a_inner1:
+    _target_: components.A
+    _name_: inner1
+    version: "1.0-inner1"
+
+  a_inner2:
+    _target_: components.A
+    _name_: inner2
+    version: "1.0-inner2"
+
+  a:
+    _target_: components.A
+    version: "1.0-root"
+    _deps_:
+      children:
+        - type: components.A
+          name: inner1
+        - type: components.A
+          name: inner2

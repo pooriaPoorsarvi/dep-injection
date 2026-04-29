@@ -1,0 +1,6 @@
+extends: parent
+
+components:
+  b:
+    threshold: 99
+    label: "overridden-label"
