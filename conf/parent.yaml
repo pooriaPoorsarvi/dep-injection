@@ -23,6 +23,10 @@ components:
     _name_: inner2
     version: "1.0-inner2"
 
+  f:
+    _target_: components.init_f
+    f: 42
+
   a:
     _target_: components.A
     version: "1.0-root"

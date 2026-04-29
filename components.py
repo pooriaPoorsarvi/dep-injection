@@ -28,12 +28,24 @@ class A:
         self,
         b: B,
         d: D,
+        f: F,
         version: str,
         children: Optional[list[A]] = None,
     ):
         self.b = b
         self.d = d
+        self.f = f
         self.version = version
         self.children = children or []
         n = len(self.children)
         print(f"  [A.__init__] version={version} ({n} children)")
+
+class F:
+    f: int
+    def __init__(self, f: int):
+        self.f = f
+        print(f"  [F.__init__] f={f}")
+
+def init_f(f: int) -> F:
+    print(f"  [F.__init__] f={f}")
+    return F(f=f)

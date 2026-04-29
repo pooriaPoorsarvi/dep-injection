@@ -37,6 +37,7 @@ def main():
     print(f"a.b.c.name             : {a.b.c.name}")
     print(f"a.d.tag                : {a.d.tag}")
     print(f"len(a.children)        : {len(a.children)}")
+    print(f"a.f.f                  : {a.f.f}")
     for i, child in enumerate(a.children):
         print(f"a.children[{i}].version : {child.version}")
         print(f"a.children[{i}].children: {child.children}")
